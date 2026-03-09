@@ -1,0 +1,75 @@
+# Site Settings
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "default"
+
+locale: "ko-KR"
+title: "김진철 | C# WPF Developer"
+subtitle: "7년 실무 경력 데스크톱 애플리케이션 전문 개발자"
+name: "김진철"
+description: "C# WPF 전문 개발자 포트폴리오. 상용 프로그램 개발, 하드웨어 연동, 실시간 데이터 처리 7년 경력."
+url: "https://jckim0721.github.io"
+baseurl: ""
+
+# Author
+author:
+  name: "김진철"
+  avatar: "/assets/images/profile.png"
+  bio: "C# WPF 7년 실무 경력<br>상용 프로그램 · 하드웨어 연동 · 성능 최적화"
+  location: "Seoul, South Korea"
+  email: "jckim0721@gmail.com"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/jckim0721"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:jckim0721@gmail.com"
+
+# Reading Files
+include:
+  - _pages
+
+# Collections
+collections:
+  portfolio:
+    output: true
+    permalink: /:collection/:path/
+
+# Defaults
+defaults:
+  # _pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      sidebar:
+        nav: "main"
+  # _portfolio
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: false
+      share: false
+      sidebar:
+        nav: "main"
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+
+# Encoding
+encoding: "utf-8"
+
+# Markdown Processing
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false

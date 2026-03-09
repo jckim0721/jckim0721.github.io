@@ -1,0 +1,9 @@
+main:
+  - title: "소개"
+    url: /about/
+  - title: "프로젝트"
+    url: /portfolio/
+  - title: "기술 스택"
+    url: /skills/
+  - title: "연락처"
+    url: /contact/
