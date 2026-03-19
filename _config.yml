@@ -3,10 +3,10 @@ remote_theme: "mmistakes/minimal-mistakes@4.26.2"
 minimal_mistakes_skin: "default"
 
 locale: "ko-KR"
-title: "김진철 | C# WPF Developer"
-subtitle: "7년 실무 경력 데스크톱 애플리케이션 전문 개발자"
+title: "김진철 | Software Developer"
+subtitle: "C# WPF 7년 실무 + 웹 풀스택 개발"
 name: "김진철"
-description: "C# WPF 전문 개발자 포트폴리오. 상용 프로그램 개발, 하드웨어 연동, 실시간 데이터 처리 7년 경력."
+description: "C# WPF 전문 개발자 포트폴리오. 상용 프로그램 개발, 하드웨어 연동, 실시간 데이터 처리 7년 경력. 웹 풀스택(Next.js, ASP.NET Core) 확장 중."
 url: "https://jckim0721.github.io"
 baseurl: ""
 
@@ -14,7 +14,7 @@ baseurl: ""
 author:
   name: "김진철"
   avatar: "/assets/images/profile.png"
-  bio: "C# WPF 7년 실무 경력<br>상용 프로그램 · 하드웨어 연동 · 성능 최적화"
+  bio: "C# WPF 7년 실무 경력<br>상용 프로그램 · 하드웨어 연동 · 성능 최적화<br>웹 풀스택 확장 중 (Next.js, ASP.NET Core)"
   location: "Seoul, South Korea"
   email: "jckim0721@gmail.com"
   links:

@@ -9,13 +9,13 @@ toc_sticky: true
 
 ## 프로필
 
-**C# WPF 전문 개발자 | 7년 실무 경력**
+**Software Developer | C# WPF 7년 실무 + 웹 풀스택**
 
-상용 프로그램 개발부터 하드웨어 연동, 실시간 데이터 처리까지 검증된 경험을 보유한 데스크톱 애플리케이션 개발자입니다.
+상용 프로그램 개발부터 하드웨어 연동, 실시간 데이터 처리까지 검증된 데스크톱 개발 경험을 보유하고 있으며, 최근 웹 풀스택 개발로 영역을 확장하고 있습니다.
 
-- **전문 분야**: C# WPF 데스크톱 애플리케이션 개발
+- **전문 분야**: C# WPF 데스크톱 애플리케이션, 하드웨어 연동
+- **확장 중**: 웹 풀스택 (Next.js, ASP.NET Core), AI 연동
 - **학력**: 한양대학교 전자시스템공학 학사
-- **핵심 역량**: 하드웨어 연동, 실시간 데이터 처리, 성능 최적화
 
 ---
 
@@ -40,6 +40,25 @@ toc_sticky: true
 
 ---
 
+## 개인 프로젝트
+
+### BabyMeal Planner — AI 유아 식단 웹앱
+**2026.01 ~ 진행 중**
+
+- Next.js 16 + React 19 + TypeScript + Supabase 풀스택 개발
+- Google Gemini API 기반 AI 맞춤 식단 생성 (연동 예정)
+- Google OAuth 인증, RLS 보안 정책, 모바일 퍼스트 디자인
+- **의미**: 데스크톱 → 모던 웹 풀스택으로의 기술 확장
+
+### ASP.NET Web App — CI/CD 파이프라인
+**2025 ~ 2026**
+
+- ASP.NET Core + Entity Framework Core + Docker
+- GitHub Actions CI/CD 구축, Render 클라우드 배포 완료
+- **의미**: .NET Framework → .NET Core 웹 생태계 확장
+
+---
+
 ## 핵심 강점
 
 ### 1. 상용 프로그램 개발 경험
@@ -53,3 +72,6 @@ UART, CAN, TCP/IP 등 다양한 통신 프로토콜 경험과 GPS, 영상 장비
 
 ### 4. 창의적 문제 해결
 API 토큰 제한 우회 로직(면허번호 기준 60분 분산 처리), unsafe 포인터를 활용한 실시간 영상 처리 최적화 등 기술적 제약을 창의적으로 해결합니다.
+
+### 5. 빠른 기술 확장
+C#/WPF 전문성을 기반으로 Next.js, React, TypeScript, Docker, CI/CD 등 모던 웹/DevOps 기술을 빠르게 습득하고 실전 프로젝트에 적용하고 있습니다.
